@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Avaliar Filme ou Série - JHOWFLIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="secao formulario">
+    <h1 class="titulo-pagina">Avaliar Filme ou Série</h1>
+
+    <form action="#" method="post" class="form">
+
+        <div class="grupo">
+            <label for="titulo">Título:</label>
+            <input id="titulo" type="text" name="titulo" required placeholder="Ex: Breaking Bad">
+        </div>
+
+        <div class="grupo">
+            <label for="tipo">Tipo:</label>
+            <select id="tipo" name="tipo">
+                <option value="Filme">Filme</option>
+                <option value="Série">Série</option>
+            </select>
+        </div>
+
+        <div class="grupo">
+            <label for="nome">Seu Nome:</label>
+            <input id="nome" type="text" name="nome" maxlength="50" placeholder="Ex: Douglinhas Rogerio Paulão da Silva">
+        </div>
+
+        <div class="grupo">
+            <label for="idade">Idade:</label>
+            <input id="idade" type="number" name="idade" min="1" max="120" placeholder="Ex: 18">
+        </div>
+
+        <div class="grupo">
+            <label for="email">E-mail:</label>
+            <input id="email" type="email" name="email" placeholder="Ex: seuemail@gmail.com">
+        </div>
+
+        <div class="grupo">
+            <label for="nota">Nota (0 a 10):</label>
+            <input id="nota" type="number" name="nota" min="0" max="10" required>
+        </div>
+
+        <div class="grupo">
+            <label for="data">Data da Avaliação:</label>
+            <input id="data" type="date" name="data">
+        </div>
+
+        <div class="grupo">
+            <label>Você recomendaria?</label>
+            <div class="opcoes">
+                <label class="radio-item">
+                    <input type="radio" name="recomenda" value="sim" required>
+                    <span>Sim</span>
+                </label>
+
+                <label class="radio-item">
+                    <input type="radio" name="recomenda" value="nao">
+                    <span>Não</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="grupo">
+            <label for="onde">Onde assistiu?</label>
+            <select id="onde" name="onde">
+                <option value="Cinema">Cinema</option>
+                <option value="Streaming">Streaming</option>
+                <option value="TV">TV</option>
+                <option value="Outro">Outro</option>
+            </select>
+        </div>
+
+        <div class="grupo">
+            <label for="genero">Gênero favorito:</label>
+            <input id="genero" type="text" name="genero" placeholder="Ex: Ação, Comédia...">
+        </div>
+
+        <div class="grupo">
+            <label for="comentario">Mensagem/Comentário:</label>
+            <textarea id="comentario" name="comentario" rows="4" placeholder="Escreva aqui sua opinião"></textarea>
+        </div>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="confirmar" required>
+            <span>Confirmo o envio das informações</span>
+        </label>
+
+        <button type="submit" class="botao-enviar">Enviar Avaliação</button>
+
+    </form>
+</section>
+
+</body>
+</html>
